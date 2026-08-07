@@ -11,7 +11,7 @@ src/
     │   ├── Filter.java          # Low-Pass, Band-Pass, High-Pass met Resonance
     │   └── Envelope.java        # ADSR-generator voor Filter en Amp
     └── gui/                     # De JavaFX Presentatielaag
-        ├── MainView.java        # De complete Roland SP-808 layout (Knoppen, LCD)
+        ├── MainView.java        # layout (Knoppen, LCD)
         ├── DBeamWidget.java     # Het visuele component voor de D-Beam controller
         ├── FaderWidget.java     # Herbruikbare fader/knop componenten
         └── GuiController.java   # Vertaalt GUI-acties naar audio-parameters
